@@ -1,4 +1,5 @@
 
+
 # Experiments
 
 [![Static Badge](https://img.shields.io/badge/License-Apache%202.0-blue)](./LICENSE)
@@ -27,3 +28,5 @@ Every single file is a standalone project, so the only thing you need to do is t
 ```shell
 git clone https://github.com/FateScript/experiments.git
 ```
+
+Some projects may require additional Python dependencies (e.g., `torch`, `numpy`, `transformers`).
