@@ -16,6 +16,7 @@ algorithm is a collection of algorithm implementations.
 **Sampling:**
 
 - `a_res.py` - A-Res algorithm for weighted random sampling.
+- `reservoir_sampling.py` - Reservoir sampling (Algorithm R) for uniform sampling from a stream of unknown length.
 
 **Recursion & Mathematics:**
 
